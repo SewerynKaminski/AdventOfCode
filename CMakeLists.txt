@@ -32,4 +32,6 @@ add_subdirectory( year2022 )
 #add_subdirectory( year2023 )
 add_subdirectory( year2024 )
 
+add_subdirectory( year2026 )
+
 #===============================================================================
