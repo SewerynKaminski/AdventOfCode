@@ -15,6 +15,7 @@
 #include <list>
 #include <unordered_set>
 #include <cstdint>
+#include <print>
 
 #include "aoc.h"
 #include "defines"
