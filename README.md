@@ -393,7 +393,23 @@
   
   * [Day 25](year2024/day25) - Code Chronicle 🟊
 </details>
-    
+
+<details><summary><a href="year2025">2025</a>
+✩       ✩       ✩       ✩       ✩       ✩
+✩      ✩      ✩      ✩      ✩      ✩
+</summary>
+</details>
+
+<details><summary><a href="year2026">2026</a>
+ :star: :star: ✩      ✩      ✩      ✩      ✩      ✩      ✩      ✩      ✩      ✩
+ ✩      ✩      ✩      ✩      ✩
+</summary>
+  
+  * [Day 1](year2026/day01) - Dusty Shed :star:
+
+  * [Day 2](year2026/day02) - Fulminating Farmland :star:
+</details>
+
 Legend
 - :star: - both parts
 - 🟊 - one part
