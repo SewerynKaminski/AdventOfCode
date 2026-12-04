@@ -401,12 +401,14 @@
 </details>
 
 <details><summary><a href="year2026">2026</a>
- :star: :star: ✩      ✩      ✩      ✩      ✩      ✩      ✩      ✩      ✩      ✩
+ :star: :star: :star:       ✩      ✩      ✩      ✩      ✩      ✩      ✩      ✩      ✩
 </summary>
   
   * [Day 1](year2026/day01) - Dusty Shed :star:
 
   * [Day 2](year2026/day02) - Fulminating Farmland :star:
+
+  * [Day 3](year2026/day03) - Foggy Forest :star:
 </details>
 
 Legend
