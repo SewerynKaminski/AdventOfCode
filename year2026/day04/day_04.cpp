@@ -31,8 +31,9 @@ std::vector<std::string> load( std::istream& file ) {
 
 int minimum_instructions ( std::string line ) {
   bool ok = true;
+  int d=1;
 
-  for ( auto d=1; d < line.size(); d++ ) {
+  for ( ; d < line.size(); d++ ) {
      auto l = line;
      ok = true;
      for ( auto i=0; i<l.size()-d; i++ ) {
