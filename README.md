@@ -418,7 +418,7 @@
     
   * [Day 7](year2026/day07) - Lava Flows 🟊
     
-  * [Day 8](year2026/day08) - Word Pass 🟊
+  * [Day 8](year2026/day08) - Word Pass :star:
 </details>
 
 Legend
