@@ -401,7 +401,7 @@
 </details>
 
 <details><summary><a href="year2026">2026</a>
- :star: :star: :star: :star: :star: :star:      ✩      ✩      ✩      ✩      ✩      ✩
+ :star: :star: :star: :star: :star: :star:      🟊      ✩      ✩      ✩      ✩      ✩
 </summary>
   
   * [Day 1](year2026/day01) - Dusty Shed :star:
@@ -415,6 +415,8 @@
   * [Day 5](year2026/day05) - Rhythmic Factory :star:
 
   * [Day 6](year2026/day06) - Obscured Airfield :star:
+    
+  * [Day 7](year2026/day07) - Lava Flows 🟊
 </details>
 
 Legend
