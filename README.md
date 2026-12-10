@@ -401,7 +401,7 @@
 </details>
 
 <details><summary><a href="year2026">2026</a>
- :star: :star: :star: :star: :star: :star: :star:     🟊      ✩      ✩      ✩      ✩
+ :star: :star: :star: :star: :star: :star: :star:     🟊      🟊      🟊      ✩      ✩
 </summary>
   
   * [Day 1](year2026/day01) - Dusty Shed :star:
@@ -419,6 +419,10 @@
   * [Day 7](year2026/day07) - Lava Flows 🟊
     
   * [Day 8](year2026/day08) - Word Pass :star:
+    
+  * [Day 9](year2026/day09) - Peaceful Parlor 🟊
+    
+  * [Day 10](year2026/day10) - Icy Expanse 🟊
 </details>
 
 Legend
